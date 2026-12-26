@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6132,["132","static/chunks/132-7212548c1dc97ef0.js","852","static/chunks/app/lab/authorized-720p/page-32614c975008155d.js"],"VerifiedNASA720Player"]
+3:I[1872,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"YgKz7SUXbdG_0kW99H021","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-5xl space-y-4 p-4","dir":"rtl","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"تست مستقل 720p"}],["$","p",null,{"className":"text-sm","children":"کهکشان Sombrero — تصاویر علمی واقعی، نسخهٔ بی‌صدا. منبع مستقیم رسمی؛ دسترسی به میزبان ناسا لازم است."}],["$","$L2",null,{}],["$","p",null,{"className":"text-sm","dir":"ltr","children":"Credit: NASA, ESA, CSA, STScI · 1280 × 720 · 30 FPS"}],["$","a",null,{"className":"text-sm underline","href":"https://science.nasa.gov/asset/webb/sombrero-galaxy-fade-visible-near-infrared-mid-infrared/","target":"_blank","rel":"noopener noreferrer","children":"منبع رسمی و اطلاعات فایل"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
