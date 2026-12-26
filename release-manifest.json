@@ -1,5 +1,5 @@
 {
-  "version": "20261226-pages-main",
+  "version": "20261226-pages-main-r2",
   "basePath": "/ytbplay-pages-lab",
   "scope": "independent authorised library UI; compiled authorized player lab preserved; no relay or video file hosting",
   "files": [
@@ -190,13 +190,13 @@
     },
     {
       "path": "site.css",
-      "size": 5281,
-      "sha256": "f3d6029c9d665ab72af9058821b464bb80967ec1124977301b427652b3f1facd"
+      "size": 5315,
+      "sha256": "c3f2fe69980a200f2a974a7c6b4bb613884fc7843329a50e57c540fe2acf3a69"
     },
     {
       "path": "site.js",
-      "size": 8611,
-      "sha256": "cd1144b0ba0eccd90e4d48e17dcfe17742994289b0ff6bf255f98f635dbf4c33"
+      "size": 8669,
+      "sha256": "e0e6d72af2f49a03a9fddeb57d9d2caf635a79d722bf695065428c66c048cc6f"
     }
   ]
 }
